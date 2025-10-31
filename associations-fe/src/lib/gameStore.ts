@@ -3,7 +3,7 @@ import type { ServerMessage, ClientMessage, RoomState, Player } from "./types";
 import { MessageType } from "./types";
 import { env } from "$env/dynamic/public";
 
-const WS_URL = env.VITE_WS_URL || "ws://localhost:8080";
+const WS_URL = import.meta.env.VITE_WS_URL || "ws://localhost:8080";
 
 interface GameStore {
 	connected: boolean;
